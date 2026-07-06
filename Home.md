@@ -1,5 +1,3 @@
-# DiGi.Unit Wiki
-
 Comprehensive unit converter for engineering, thermodynamic, structural, and volumetric values.
 
 * **Target Framework:** `netstandard2.0`
